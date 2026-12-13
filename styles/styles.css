@@ -1,0 +1,58 @@
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  display: block;
+}
+
+p {
+  text-align: start;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+}
+
+.index-list {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 5px;
+  margin: 0 auto;
+}
+
+.ingredients-list {
+  background-color: aliceblue;
+  color: black;
+  display: inline-block;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.credit {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.steps {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  padding: auto;
+  margin: 0 auto;
+}
